@@ -2,8 +2,6 @@
 
 **Name: MD Mazharul Islam**
 
-**Student number: 2303918**
-
 **Mail: mazharul.islam@centria.fi**
 
 _Here are answers of all excercises from **Markdown tutorial**_:
